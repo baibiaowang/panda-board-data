@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "started_at": "2026-12-05T20:00:06+08:00",
-  "finished_at": "2026-12-05T20:05:27+08:00",
-  "announcement_added": 122,
+  "started_at": "2026-12-06T08:00:07+08:00",
+  "finished_at": "2026-12-06T08:04:16+08:00",
+  "announcement_added": 52,
   "kline_updated": 0,
-  "market_cap_updated": 0,
-  "commit": "af87afc72c777500a04d717ffe23dbac49fef8fc",
-  "version": "20261205-200006"
+  "market_cap_updated": 4432,
+  "commit": null,
+  "version": "20261206-080007"
 }
