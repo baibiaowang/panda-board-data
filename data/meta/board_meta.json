@@ -1,1 +1,1 @@
-[{"key":"kline_last_attempt","value":"{\"target_end\": \"2026-12-19\", \"requested\": 15, \"errors\": 15, \"empty\": 0, \"at\": \"2026-12-20T12:01:57.008517+08:00\"}"},{"key":"last_update_at","value":"2026-12-20T12:02:12+08:00"},{"key":"last_version","value":"20261220-120006"}]
+[{"key":"kline_last_attempt","value":"{\"target_end\": \"2026-12-20\", \"requested\": 4276, \"errors\": 15, \"empty\": 0, \"at\": \"2026-12-20T20:04:21.610013+08:00\"}"},{"key":"last_update_at","value":"2026-12-20T20:04:40+08:00"},{"key":"last_version","value":"20261220-200016"}]
